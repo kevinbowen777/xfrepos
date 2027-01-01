@@ -27,6 +27,26 @@ with advance notice in the **Deprecations** section of releases.
 
 .. towncrier release notes start
 
+xfrepos 0.11.0 (2027-01-01)
+===========================
+
+New features
+------------
+
+-  (`#39 <https://github.com/kevinbowen777/xfrepos/issues/39>`_): Add new thunar-plugin: thunar-disk-usage-plugin
+
+
+Contributor-facing changes
+--------------------------
+
+- : Bump actions/upload-pages-artifact from 5.0.0 to 5.0.1
+
+- : Convert ruff config per-file-ignores to rule names
+
+- : Update .python-versions to 3.15.3, 3.14.11
+
+- : Update poetry in gh actions from 2.5.3 to 2.5.4
+
 xfrepos 0.10.0 (2026-11-20)
 ===========================
 

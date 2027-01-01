@@ -1,6 +1,6 @@
 [project]
 name = "xfrepos"
-version = "0.10.0"
+version = "0.11.0"
 description = "A collection of scripts to maintain local Xfce repositories"
 requires-python = ">=3.12.0, <3.16.0"
 dependencies = []
@@ -39,12 +39,12 @@ Documentation = "https://github.com/kevinbowen777/xfrepos/README.md"
 
 [tool.poetry.group.dev.dependencies]
 pre-commit = "4.7.0"
-ruff = "0.17.6"
-nox = "2026.10.20"
+ruff = "0.17.8"
+nox = "2026.12.24"
 pytest = "9.2.0"
 pytest-cov = "7.1.0"
 pytest-sugar = "1.1.1"
-coverage = { version = "7.17.4", extras = ["toml"] }
+coverage = { version = "7.18.1", extras = ["toml"] }
 towncrier = "26.9.0"
 
 [tool.poetry.requires-plugins]
@@ -186,7 +186,7 @@ unfixable = []
 dummy-variable-rgx = "^(_+|(_+[\\p{XID_Continue}]*[\\p{XID_Continue}--_]+?))$"
 
 [tool.ruff.lint.per-file-ignores]
-"**/test_*.py" = ["S101"]
+"**/test_*.py" = ["assert"]
 
 [tool.ruff.lint.mccabe]
 # Unlike Flake8, default to a complexity level of 10.
