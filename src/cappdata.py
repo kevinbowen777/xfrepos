@@ -4,8 +4,8 @@ Purpose: component lists and query function for use with
            xfrepos.py and associated scripts
 
 source: https://gitlab.com/kevinbowen/xfrepos
-version: 0.10.0
-updated: 20261120
+version: 0.11.0
+updated: 20270101
 @author: kevin.bowen@gmail.com
 """
 
@@ -80,6 +80,7 @@ def component_list(component_group_list):
     if component_group_list == "thunar-plugins":
         return [
             "thunar-archive-plugin",
+            "thunar-disk-usage-plugin",
             "thunar-media-tags-plugin",
             "thunar-shares-plugin",
             "thunar-vcs-plugin",
